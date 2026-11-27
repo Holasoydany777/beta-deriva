@@ -1,9 +1,9 @@
 {
   "nombre": "Beta Deriva",
-  "version": "1.65.1",
-  "url": "https://media.githubusercontent.com/media/Holasoydany777/beta-deriva/21c72cf67a3f87e968e5355db2ce55e488c64ac4/modpack/Beta-Deriva-1.65.1.zip",
-  "sha256": "ec012f2af8644902ff42b6c3ca8cfa048950a87b4d65c1e74a6ce004d6e1ac7e",
-  "size": 303175293,
+  "version": "1.79.0",
+  "url": "https://media.githubusercontent.com/media/Holasoydany777/beta-deriva/dfed1dda16c0795780382a38061d9ab7b937612e/modpack/Beta-Deriva-1.79.0.zip",
+  "sha256": "37821ef5cefef69425744118621917047311cc303fa68aeb994624ce70f0c6c7",
+  "size": 309270520,
   "launcher_beta": {
     "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/Holasoydany777/beta-deriva/main/launcher/Launcher-Derivaland-Beta-Setup-1.1.1.exe",
@@ -24,6 +24,6 @@
     }
   },
   "notas": {
-    "1.65.1": "Beta Deriva: el modpack Coralosis 1.65.0 en versión exclusiva para la Beta Test. Arreglado: el launcher no reconocía el modpack."
+    "1.79.0": "Beta Deriva con Coralosis 1.79.0 (coralosis-2.14.0 y minimapa-1.6.0), la misma versión que el servidor de la beta."
   }
 }

@@ -2,7 +2,7 @@
 
 Repositorio **exclusivo de la Beta Test de Derivaland**. No es el de la serie (ese es `derivaland-versiones`).
 
-- **Modpack**: Beta Deriva 1.65.1 (el modpack Coralosis 1.65.0 con nombre propio para la beta).
+- **Modpack**: Beta Deriva 1.79.0 (el modpack Coralosis 1.79.0, con coralosis-2.14.0 y minimapa-1.6.0, con nombre propio para la beta).
 - **Launcher**: Launcher Derivaland Beta 1.1.1 (enseña el modpack como "Beta Deriva BETATEST"). Lee `version.json` de este repo y descarga de aquí el modpack y sus actualizaciones.
 
 El modpack va con Git LFS (`modpack/`) y el instalador del launcher en `launcher/`, igual que en `derivaland-versiones`.
