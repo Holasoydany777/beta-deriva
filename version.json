@@ -1,0 +1,29 @@
+{
+  "nombre": "Beta Deriva",
+  "version": "1.65.0",
+  "url": "https://github.com/Holasoydany777/beta-deriva/releases/download/beta-deriva-1.65.0/Beta-Deriva-1.65.0.zip",
+  "sha256": "7aa75442a1e68cf3ed51c0253a7522fec1d130bb799fcf2abfa4c799c0564325",
+  "size": 303175285,
+  "launcher_beta": {
+    "version": "1.1.0",
+    "url": "https://github.com/Holasoydany777/beta-deriva/releases/download/launcher-beta-1.1.0/Launcher-Derivaland-Beta-Setup-1.1.0.exe",
+    "sha256": "c281eb60f8b16634f68f3cb4ee63aa1634a7b56e6eccbafaa6e587e181e8c54e",
+    "minimo": "1.1.0"
+  },
+  "bloqueados": [],
+  "admins": [],
+  "moderadores": [],
+  "beta": {
+    "abierta": true,
+    "acceso": "abierto",
+    "aprobados": [],
+    "anuncio": {
+      "id": "bienvenida-beta-deriva",
+      "texto": "¡Bienvenido/a a la Beta Test de Derivaland! Si encuentras un bug, repórtalo en el Discord con captura.",
+      "tipo": "info"
+    }
+  },
+  "notas": {
+    "1.65.0": "Beta Deriva 1.65.0: el modpack Coralosis 1.65.0 en versión exclusiva para la Beta Test."
+  }
+}
