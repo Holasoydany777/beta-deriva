@@ -1,9 +1,9 @@
 {
   "nombre": "Beta Deriva",
-  "version": "1.79.0",
-  "url": "https://media.githubusercontent.com/media/Holasoydany777/beta-deriva/dfed1dda16c0795780382a38061d9ab7b937612e/modpack/Beta-Deriva-1.79.0.zip",
-  "sha256": "37821ef5cefef69425744118621917047311cc303fa68aeb994624ce70f0c6c7",
-  "size": 309270520,
+  "version": "1.83.0",
+  "url": "https://media.githubusercontent.com/media/Holasoydany777/beta-deriva/10163d9ce24cfe86c7ad0ed3c5afe2b644921113/modpack/Beta-Deriva-1.83.0.zip",
+  "sha256": "59c5935f3b68925bec0b2fd745995af8e32535eacc2a4b6750671aa2bf332006",
+  "size": 292027192,
   "launcher_beta": {
     "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/Holasoydany777/beta-deriva/main/launcher/Launcher-Derivaland-Beta-Setup-1.1.1.exe",
@@ -21,9 +21,18 @@
       "id": "bienvenida-beta-deriva",
       "texto": "¡Bienvenido/a a la Beta Test de Derivaland! Si encuentras un bug, repórtalo en el Discord con captura.",
       "tipo": "info"
+    },
+    "servidor": {
+      "ip": "cavendish.banana.fpsorchard.com:10553",
+      "nombre": "Servidor de la Beta"
     }
   },
   "notas": {
-    "1.79.0": "Beta Deriva con Coralosis 1.79.0 (coralosis-2.14.0 y minimapa-1.6.0), la misma versión que el servidor de la beta."
+    "1.79.0": "Beta Deriva con Coralosis 1.79.0 (coralosis-2.14.0 y minimapa-1.6.0), la misma versión que el servidor de la beta.",
+    "1.83.0": "Beta Deriva con Coralosis 1.83.0 (coralosis-2.17.1 y minimapa-1.7.0), la misma versión que el servidor de la beta. Nueva pantalla de inicio: Jugar entra directo al servidor de la beta."
+  },
+  "servidor": {
+    "ip": "cavendish.banana.fpsorchard.com:10553",
+    "nombre": "Servidor de la Beta"
   }
 }
